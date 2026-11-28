@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="Bai 1/Bai 1.csproj" />
+  <Project Path="Bai 2/Bai 2.csproj" />
+  <Project Path="Bai 3/Bai 3.csproj" />
+  <Project Path="Bai 6/Bai 6.csproj" />
+  <Project Path="ConsoleApp1/Bai 4.csproj" />
+  <Project Path="ConsoleApp2/Bai 5.csproj" />
+</Solution>
